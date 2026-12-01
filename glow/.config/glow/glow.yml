@@ -1,0 +1,17 @@
+# style name or JSON path (default "auto")
+style: "auto"
+
+# mouse support (TUI-mode only)
+mouse: true
+
+# use pager to display markdown
+pager: false
+
+# use tui mode to display markdown
+tui: true
+
+# word-wrap at width
+width: 160
+
+# show all files, including hidden and ignored.
+all: false
